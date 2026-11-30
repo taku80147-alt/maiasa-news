@@ -59,12 +59,12 @@
           "topics": []
         },
         {
-          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001772934.pdf",
-          "pdf_sha256": "ef84a5af0e5ccbf6b76ca73fc4677ed0a314f55e471ab4b1255995a8a9541092",
+          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001773938.pdf",
+          "pdf_sha256": "93fd935ea30e3a49a0c39ea8f99eb6c345474525756d8a80076fad9d24bdf53c",
           "label": "【資料２】科学的介護情報システム（LIFE）［8.2MB］",
           "extractor_version": 3,
           "pdf_pages": 54,
-          "checked_at": "2026-11-26",
+          "checked_at": "2026-11-30",
           "topics": [
             {
               "heading": "このページの対応案（本文の確認が必要）",
