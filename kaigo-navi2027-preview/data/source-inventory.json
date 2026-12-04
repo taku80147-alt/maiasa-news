@@ -53,9 +53,9 @@
         "https://www.mhlw.go.jp/content/001772420.pdf"
       ],
       "index_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html",
-      "selection": "review_pending",
-      "reason": "見出しだけでは改正との関係を判断できないため、本文確認待ち。",
-      "publication": "not_listed"
+      "selection": "include",
+      "reason": "介護情報基盤のシステム移行に関する公式資料。本文の解釈は別途確認。",
+      "publication": "listed"
     },
     {
       "id": "n-notice-vol-1551",
