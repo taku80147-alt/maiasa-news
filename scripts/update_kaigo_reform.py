@@ -80,6 +80,18 @@ def scan(code,label,url,html):
  if not meetings: raise RuntimeError(f'No parseable recent meetings: {url}')
  return meetings
 
+def merge_notice(prior,row,reviewed_ids):
+ if prior and prior['source_url'] != row['source_url']:
+  # A listing-only notice contains no reviewed interpretation to carry forward.
+  # Never rebind an editorially reviewed article to a different original.
+  if prior.get('curated') is not False or row['id'] in reviewed_ids or prior.get('source_kind')!='notice':
+   raise RuntimeError('Notice source changed; editorial recheck required: '+row['id'])
+  if prior['date'] != row['date']:
+   raise RuntimeError('Notice identity date changed; editorial recheck required: '+row['id'])
+  print('Refreshing unreviewed notice link:',row['id'],prior['source_url'],'->',row['source_url'],flush=True)
+  return notice_article(row,classify)
+ return prior or notice_article(row,classify)
+
 def main():
  before=json.loads(DEST.read_text(encoding='utf-8'))
  # Correct the prior committee label without breaking already shared article IDs.
@@ -103,12 +115,13 @@ def main():
  notices=scan_notices(get(NOTICE_INDEX))
  prior_inventory=json.loads(INVENTORY.read_text(encoding='utf-8')) if INVENTORY.exists() else {}
  selected_rows=reconcile_inventory(notices,prior_inventory,[])['documents']
+ reviewed_ids=set()
+ for name in ('explainers.json','explainers-verified.json'):
+  reviewed_ids.update(a['id'] for a in json.loads(DEST.with_name(name).read_text(encoding='utf-8'))['articles'])
  for row in selected_rows:
   if row['selection']=='include':
    prior=previous.get(row['id'])
-   if prior and prior['source_url'] != row['source_url']:
-    raise RuntimeError('Notice source changed; editorial recheck required: '+row['id'])
-   merged[row['id']]=prior or notice_article(row,classify)
+   merged[row['id']]=merge_notice(prior,row,reviewed_ids)
  excluded={row['id'] for row in selected_rows if row['selection']=='excluded'}
  for item in before['articles']:
   if item.get('source_kind')=='notice' and item['id'] in excluded:continue
