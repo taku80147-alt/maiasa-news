@@ -108,6 +108,8 @@ def triage(row):
     title = unicodedata.normalize('NFKC', row['title'])
     if re.search(r'セミナー|研修会|参加案内|出展|老人の日|老人週間', title) or re.search(r'調査.{0,30}への(?:ご)?協力依頼', title):
         return 'excluded', '行事・研修・調査協力の案内。改正内容の新情報ではない。'
+    if re.search(r'ケアプランデータ連携システム.{0,30}介護保険資格確認等\s*WEB\s*サービス.{0,15}移行', title,re.I):
+        return 'include', '介護情報基盤のシステム移行に関する公式資料。本文の解釈は別途確認。'
     if re.search(r'第\s*\d+\s*期計画期間.{0,30}第\s*1\s*号保険料.{0,20}検討', title):
         return 'include', '介護保険事業計画・第1号保険料に関する検討資料。制度決定とは扱わず、本文の解釈は別途確認。'
     if re.search(r'改正|改定|見直し|公布|施行|Q\s*&\s*A|給付対象|給付と負担|中間とりまとめ|貸与価格|価格の上限', title, re.I):
