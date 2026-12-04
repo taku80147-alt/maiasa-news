@@ -2,7 +2,8 @@ import copy
 import tempfile
 import unittest
 from pathlib import Path
-from discover_kaigo_notices import scan_notices, triage, reconcile_inventory, coverage_errors
+from discover_kaigo_notices import scan_notices, triage, reconcile_inventory, coverage_errors, notice_article
+from update_kaigo_reform import merge_notice, classify
 
 
 def notice(title='福祉用具の給付対象の一部改正について', date='令和８年10月26日', volume='1549', href='/content/001762862.pdf'):
@@ -10,6 +11,22 @@ def notice(title='福祉用具の給付対象の一部改正について', date=
 
 
 class NoticeTests(unittest.TestCase):
+    def test_refresh_unreviewed_notice_link_but_not_reviewed_article(self):
+        old = scan_notices(notice(href='/content/old.pdf'))[0]
+        new = scan_notices(notice(href='/content/new.pdf'))[0]
+        prior = notice_article(old, classify)
+        updated = merge_notice(prior, new, set())
+        self.assertEqual(updated['source_url'], new['source_url'])
+        self.assertFalse(updated['curated'])
+        self.assertIn('解説準備中', updated['status'])
+        self.assertEqual(merge_notice(prior, old, set()), prior)
+        with self.assertRaises(RuntimeError):
+            merge_notice(prior, new, {prior['id']})
+        with self.assertRaises(RuntimeError):
+            merge_notice(dict(prior, curated=True), new, set())
+        with self.assertRaises(RuntimeError):
+            merge_notice(prior, dict(new, date='2026-10-27'), set())
+
     def test_notice_date_not_future_applicability_and_normalized_volume(self):
         rows = scan_notices(notice(title='令和９年２月１日からの給付対象改正', volume='１５４９'))
         self.assertEqual(rows[0]['id'], 'n-notice-vol-1549')
