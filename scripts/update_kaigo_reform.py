@@ -18,7 +18,7 @@ ROOT=Path(__file__).resolve().parent.parent
 DEST=ROOT/'kaigo-navi2027-preview'/'data'/'latest.json'
 INVENTORY=DEST.with_name('source-inventory.json')
 INDEXES=[
- ('pay','介護給付費分科会','https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126698_00022.html'),
+ ('pay','介護給付費分科会','https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126698.html'),
  ('ins','介護保険部会','https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126734.html')
 ]
 
@@ -91,6 +91,7 @@ def main():
  merged={}
  # Every configured source must be parsed. Partial success is not a full check.
  for code,label,url in INDEXES:
+  print('Checking official index:',label,url,flush=True)
   found=scan(code,label,url,get(url))
   print(label,'found',len(found))
   for item in found:
@@ -98,6 +99,7 @@ def main():
    if prior and prior['source_url'] != item['source_url']:
     raise RuntimeError('Meeting source changed; editorial recheck required: '+item['id'])
    merged[item['id']]=prior or item
+ print('Checking official notice index:',NOTICE_INDEX,flush=True)
  notices=scan_notices(get(NOTICE_INDEX))
  prior_inventory=json.loads(INVENTORY.read_text(encoding='utf-8')) if INVENTORY.exists() else {}
  selected_rows=reconcile_inventory(notices,prior_inventory,[])['documents']
