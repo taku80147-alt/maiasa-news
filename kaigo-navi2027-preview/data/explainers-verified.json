@@ -1449,12 +1449,12 @@
         "介護DX"
       ],
       "meeting_date": "2026-10-26",
-      "editorial_reviewed_on": "2026-10-28",
+      "editorial_reviewed_on": "2026-12-04",
       "status": "決定済み（2027年2月1日適用）",
       "status_kind": "enacted",
       "source_page": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html",
       "source_pdf": "https://www.mhlw.go.jp/content/001762862.pdf",
-      "pinned_pdf_sha256": "9161f9a1a2200a1d0833d49c144d8c068267a867b20e2d23c49ad252b798c0da",
+      "pinned_pdf_sha256": "b10b1b15510f38a118de085acf94d9dcb2535bb7f383c2be65f992e7d67fed42",
       "source_scope": "介護保険最新情報 Vol.1549／通知・新旧対照表（PDF2～4ページ）",
       "one_liner": "通信機能を備えた一部の福祉用具が、条件付きで介護保険の給付対象になります。通信費などは対象外です。",
       "quick": [
@@ -1487,6 +1487,11 @@
           "heading": "ここを押さえる",
           "body": "利用者の状態変化や体調不良などを知らせる通信機能が本体と分けられない場合は、全体が給付対象外です。対象製品でも、通信費・受信端末・通信環境の整備費などは給付対象外です。",
           "source": "新旧対照表／PDF4ページ"
+        },
+        {
+          "heading": "価格設定に関する確認",
+          "body": "通信機能を備えた福祉用具で月平均100件以上の貸与実績がある製品について、厚労省は通信費等を含めた価格設定の聞き取りを必要に応じて行う予定です。この件数は給付対象の要件ではありません。",
+          "source": "通知本文／PDF2ページ"
         }
       ],
       "numerical_caution": "適用は2027年2月1日からです。通信機能付きの全製品が対象になるわけではありません。",
@@ -1502,7 +1507,7 @@
         "effective_on": "2027-02-01",
         "impact": "製品を選ぶ際は、通知する情報・給付対象となる条件・別途かかる費用を確認することがポイントです。ケアマネや利用者・家族への説明でも、用具の費用と通信費などを分けて伝える必要があります。"
       },
-      "review_scope": "通知本文と新旧対照表を対照。対象種目、通信機能の条件、対象外の費用、適用日を確認。「現場では何を確認する？」は編集上の解説。原文のページ・文字列・ハッシュ照合は法的解釈全体を自動保証するものではありません。",
+      "review_scope": "通知本文と新旧対照表を対照。対象種目、通信機能の条件、対象外の費用、適用日を確認。「現場では何を確認する？」は編集上の解説。原文のページ・文字列・ハッシュ照合は法的解釈全体を自動保証するものではありません。 2026-12-04に11月29日CI保存原本のSHA256と通知本文・新旧対照表を再確認し、価格設定の聞き取りに関する記述を追加。",
       "verified_claims": [
         {
           "claim": "2027年2月1日から適用",
@@ -1539,6 +1544,12 @@
           "pdf_page": 4,
           "anchor": "通信費用、受",
           "source": "新旧対照表"
+        },
+        {
+          "claim": "月平均100件以上の貸与実績がある通信機能付き製品の価格設定に関する必要に応じた聞き取り",
+          "pdf_page": 2,
+          "anchor": "月平均100件以上",
+          "source": "通知本文"
         }
       ],
       "numeric_evidence": [
@@ -1546,11 +1557,16 @@
           "pdf_page": 2,
           "literal": "令和９年２月１日",
           "scope": "本通知の改正内容の適用日"
+        },
+        {
+          "pdf_page": 2,
+          "literal": "月平均100件以上",
+          "scope": "通信機能を備えた福祉用具の製品別貸与実績。価格設定に関する聞き取りの対象であり給付条件ではない"
         }
       ]
     }
   ],
-  "source_verified_at": "2026-10-28",
+  "source_verified_at": "2026-12-04",
   "verification_scope": "All PDF pages, table candidates and exception-note candidates extracted; originals archived in CI. Pinned PDF hashes, page anchors, numeric literals and article hashes checked. Text coverage >=75% for multi-page files. Scope and legal meaning are editorial, not automatically certified.",
   "source_audits": [
     {
@@ -2333,9 +2349,9 @@
     {
       "id": "n-notice-vol-1549",
       "source_pdf": "https://www.mhlw.go.jp/content/001762862.pdf",
-      "sha256": "9161f9a1a2200a1d0833d49c144d8c068267a867b20e2d23c49ad252b798c0da",
+      "sha256": "b10b1b15510f38a118de085acf94d9dcb2535bb7f383c2be65f992e7d67fed42",
       "pdf_pages_read": 14,
-      "characters_read": 12603,
+      "characters_read": 12602,
       "evidence_checks": [
         {
           "claim": "2027年2月1日から適用",
@@ -2372,6 +2388,12 @@
           "pdf_page": 4,
           "anchor": "通信費用、受",
           "status": "located"
+        },
+        {
+          "claim": "月平均100件以上の貸与実績がある通信機能付き製品の価格設定に関する必要に応じた聞き取り",
+          "pdf_page": 2,
+          "anchor": "月平均100件以上",
+          "status": "located"
         }
       ],
       "numeric_checks": [
@@ -2380,10 +2402,16 @@
           "literal": "令和９年２月１日",
           "scope": "本通知の改正内容の適用日",
           "status": "located"
+        },
+        {
+          "pdf_page": 2,
+          "literal": "月平均100件以上",
+          "scope": "通信機能を備えた福祉用具の製品別貸与実績。価格設定に関する聞き取りの対象であり給付条件ではない",
+          "status": "located"
         }
       ],
       "readable_page_rate": 1.0,
-      "article_sha256": "dafc2541e98f9048d73cdab6a9df369674c70d0cd47e17724fe1445a8d71d807",
+      "article_sha256": "8bab492dfa4c0e1b36c25a2aed32d5863788ab93b4f91627e3d4b37d62ca204b",
       "tables_extracted": 2,
       "notes_and_exceptions_candidates": 13,
       "pages_requiring_visual_review": [],
