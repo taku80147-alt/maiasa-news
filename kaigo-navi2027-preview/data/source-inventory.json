@@ -6,6 +6,32 @@
   ],
   "documents": [
     {
+      "id": "n-notice-vol-1555",
+      "date": "2026-12-01",
+      "title": "介護保険最新情報vol.1555(「令和9年4月貸与分から適用予定の福祉用具の貸与価格の上限及び全国平均貸与価格の公表について(暫定版)」)",
+      "source_url": "https://www.mhlw.go.jp/content/001775189.pdf",
+      "source_urls": [
+        "https://www.mhlw.go.jp/content/001775189.pdf"
+      ],
+      "index_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html",
+      "selection": "include",
+      "reason": "改正・制度運用・Q&Aに関する一次資料。本文の解釈は別途確認。",
+      "publication": "listed"
+    },
+    {
+      "id": "n-notice-vol-1554",
+      "date": "2026-11-27",
+      "title": "介護保険最新情報vol.1554(「介護保険資格確認等WEB サービスとの連携におけるAPI 標準仕様書(第1.01版)」の公開について)",
+      "source_url": "https://www.mhlw.go.jp/content/001773784.pdf",
+      "source_urls": [
+        "https://www.mhlw.go.jp/content/001773784.pdf"
+      ],
+      "index_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html",
+      "selection": "review_pending",
+      "reason": "見出しだけでは改正との関係を判断できないため、本文確認待ち。",
+      "publication": "not_listed"
+    },
+    {
       "id": "n-notice-vol-1553",
       "date": "2026-11-26",
       "title": "介護保険最新情報Vol.1553(第10期計画期間に向けた第1号保険料に関する検討について)",
@@ -14,9 +40,9 @@
         "https://www.mhlw.go.jp/content/001772546.pdf"
       ],
       "index_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html",
-      "selection": "review_pending",
-      "reason": "見出しだけでは改正との関係を判断できないため、本文確認待ち。",
-      "publication": "not_listed"
+      "selection": "include",
+      "reason": "介護保険事業計画・第1号保険料に関する検討資料。制度決定とは扱わず、本文の解釈は別途確認。",
+      "publication": "listed"
     },
     {
       "id": "n-notice-vol-1552",
@@ -289,9 +315,9 @@
       "id": "n-notice-vol-1532",
       "date": "2026-07-31",
       "title": "介護保険最新情報Vol.1532(「介護保険制度における利用者負担等の事務処理の取扱いについて」の一部改正について)",
-      "source_url": "https://www.mhlw.go.jp/content/001737209.pdf",
+      "source_url": "https://www.mhlw.go.jp/content/001774418.pdf",
       "source_urls": [
-        "https://www.mhlw.go.jp/content/001737209.pdf"
+        "https://www.mhlw.go.jp/content/001774418.pdf"
       ],
       "index_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html",
       "selection": "include",
