@@ -6,6 +6,32 @@
   ],
   "documents": [
     {
+      "id": "n-notice-vol-1558",
+      "date": "2026-12-04",
+      "title": "介護保険最新情報vol.1558(「介護職員等処遇改善加算に関するQ&A(第2版)」について)",
+      "source_url": "https://www.mhlw.go.jp/content/001776729.pdf",
+      "source_urls": [
+        "https://www.mhlw.go.jp/content/001776729.pdf"
+      ],
+      "index_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html",
+      "selection": "include",
+      "reason": "改正・制度運用・Q&Aに関する一次資料。本文の解釈は別途確認。",
+      "publication": "listed"
+    },
+    {
+      "id": "n-notice-vol-1557",
+      "date": "2026-12-04",
+      "title": "介護保険最新情報vol.1557(「「ケアプラン点検の効果的な実施方法に関する調査研究事業(令和8年度老人保健健康増進等事業)」における令和8年度「ケアプラン点検人材養成研修」の開催について)",
+      "source_url": "https://www.mhlw.go.jp/content/001776718.pdf",
+      "source_urls": [
+        "https://www.mhlw.go.jp/content/001776718.pdf"
+      ],
+      "index_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html",
+      "selection": "review_pending",
+      "reason": "見出しだけでは改正との関係を判断できないため、本文確認待ち。",
+      "publication": "not_listed"
+    },
+    {
       "id": "n-notice-vol-1556",
       "date": "2026-12-04",
       "title": "介護保険最新情報vol.1556(「介護現場における生産性向上推進フォーラム」のご案内と周知のお願い)",
