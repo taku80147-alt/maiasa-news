@@ -3,6 +3,20 @@
   "disclaimer": "本文取得は解説の正確さを意味しません。原文の読込・確認待ちリストです。",
   "documents": [
     {
+      "pdf_url": "https://www.mhlw.go.jp/content/001776729.pdf",
+      "label": "介護保険最新情報vol.1558(「介護職員等処遇改善加算に関するQ&A(第2版)」について)",
+      "meeting_date": "2026-12-04",
+      "meeting_url": "https://www.mhlw.go.jp/content/001776729.pdf",
+      "status": "本文取得・解説未審査",
+      "pages": 31,
+      "chars": 28240,
+      "readable_page_rate": 1.0,
+      "tables_extracted": 5,
+      "notes_and_exceptions_candidates": 128,
+      "sha256": "6ea2d23ff309936edf8b861794599a3050e559b3ae9ede344d65858f5adc86d8",
+      "checked_at": "2026-12-05"
+    },
+    {
       "pdf_url": "https://www.mhlw.go.jp/content/12300000/001775919.pdf",
       "label": "【資料４】その他（物価の上昇を踏まえた対応、多床室の室料負担、短期入所療養介護における長期利用者への対応、事務手続きの簡素化、受給資格等の確認方法の見直し）［5.0MB］",
       "meeting_date": "2026-12-03",
@@ -15,6 +29,20 @@
       "notes_and_exceptions_candidates": 138,
       "sha256": "29a11c5918652fd878f33a2d52f49e6a4566b490290ef414428187cdd4a20bfe",
       "checked_at": "2026-12-04"
+    },
+    {
+      "pdf_url": "https://www.mhlw.go.jp/content/12300000/001775898.pdf",
+      "label": "【資料５】令和９年度障害福祉報酬改定検討チームにおける共生型サービスに関する議論について（報告）［893KB］",
+      "meeting_date": "2026-12-03",
+      "meeting_url": "https://www.mhlw.go.jp/stf/newpage_77688.html",
+      "status": "本文取得・解説未審査",
+      "pages": 7,
+      "chars": 13056,
+      "readable_page_rate": 1.0,
+      "tables_extracted": 12,
+      "notes_and_exceptions_candidates": 29,
+      "sha256": "42e73ea7256181e8fa32fc641f046bbc2d89f0002338289d8df8578833375603",
+      "checked_at": "2026-12-05"
     },
     {
       "pdf_url": "https://www.mhlw.go.jp/content/12300000/001775896.pdf",
@@ -57,6 +85,34 @@
       "notes_and_exceptions_candidates": 86,
       "sha256": "960fca0e9d277217a87a7c5ad3699d040a114a4fc52d7868fff42944f7641416",
       "checked_at": "2026-12-04"
+    },
+    {
+      "pdf_url": "https://www.mhlw.go.jp/content/12300000/001775891.pdf",
+      "label": "【参考資料】田中委員提出資料［531KB］",
+      "meeting_date": "2026-12-03",
+      "meeting_url": "https://www.mhlw.go.jp/stf/newpage_77688.html",
+      "status": "本文取得・解説未審査",
+      "pages": 2,
+      "chars": 2698,
+      "readable_page_rate": 1.0,
+      "tables_extracted": 2,
+      "notes_and_exceptions_candidates": 0,
+      "sha256": "1cff08a2d6054f836c1a05e679e459c40b48fab127840775ee76ba5e8dae43d8",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "pdf_url": "https://www.mhlw.go.jp/content/001775189.pdf",
+      "label": "介護保険最新情報vol.1555(「令和9年4月貸与分から適用予定の福祉用具の貸与価格の上限及び全国平均貸与価格の公表について(暫定版)」)",
+      "meeting_date": "2026-12-01",
+      "meeting_url": "https://www.mhlw.go.jp/content/001775189.pdf",
+      "status": "本文取得・解説未審査",
+      "pages": 3,
+      "chars": 1945,
+      "readable_page_rate": 1.0,
+      "tables_extracted": 0,
+      "notes_and_exceptions_candidates": 3,
+      "sha256": "d401c2cc19ac18b243b48475e7f828cb817e0bd8beb1e0345c32a45f1c6575e9",
+      "checked_at": "2026-12-05"
     },
     {
       "pdf_url": "https://www.mhlw.go.jp/content/12300000/001773939.pdf",
