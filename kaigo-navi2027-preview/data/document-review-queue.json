@@ -297,6 +297,34 @@
       "checked_at": "2026-11-28"
     },
     {
+      "pdf_url": "https://www.mhlw.go.jp/content/001772546.pdf",
+      "label": "介護保険最新情報Vol.1553(第10期計画期間に向けた第1号保険料に関する検討について)",
+      "meeting_date": "2026-11-26",
+      "meeting_url": "https://www.mhlw.go.jp/content/001772546.pdf",
+      "status": "本文取得・解説未審査",
+      "pages": 5,
+      "chars": 4258,
+      "readable_page_rate": 1.0,
+      "tables_extracted": 0,
+      "notes_and_exceptions_candidates": 3,
+      "sha256": "8289649f64ef21151d069d26821714d98e75b0a9f00444b7ce15fb0fa4e824ac",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "pdf_url": "https://www.mhlw.go.jp/content/001772420.pdf",
+      "label": "介護保険最新情報Vol.1552(ケアプランデータ連携システムの介護保険資格確認等WEB サービスへの移行について(その2))",
+      "meeting_date": "2026-11-25",
+      "meeting_url": "https://www.mhlw.go.jp/content/001772420.pdf",
+      "status": "本文取得・解説未審査",
+      "pages": 9,
+      "chars": 8782,
+      "readable_page_rate": 1.0,
+      "tables_extracted": 1,
+      "notes_and_exceptions_candidates": 9,
+      "sha256": "f77deff561416c57e577c3fb7c1c95636578da0c1dd5b2de8f9c7b0f72319191",
+      "checked_at": "2026-12-06"
+    },
+    {
       "pdf_url": "https://www.mhlw.go.jp/content/12300000/001771546.pdf",
       "label": "【資料５－１】令和８年度介護従事者処遇状況等調査結果のポイント（案）［531KB］",
       "meeting_date": "2026-11-20",
@@ -1609,6 +1637,20 @@
       "notes_and_exceptions_candidates": 28,
       "sha256": "2def12700686ece5d4b2c208bdda4c149814d867af8dec91b5e53380657d7da6",
       "checked_at": "2026-11-04"
+    },
+    {
+      "pdf_url": "https://www.mhlw.go.jp/content/001774418.pdf",
+      "label": "介護保険最新情報Vol.1532(「介護保険制度における利用者負担等の事務処理の取扱いについて」の一部改正について)",
+      "meeting_date": "2026-07-31",
+      "meeting_url": "https://www.mhlw.go.jp/content/001774418.pdf",
+      "status": "本文取得・解説未審査",
+      "pages": 99,
+      "chars": 107699,
+      "readable_page_rate": 0.98,
+      "tables_extracted": 53,
+      "notes_and_exceptions_candidates": 153,
+      "sha256": "e38a84368e4aba06ccb280dba190827fae7092aedd4eaf382f920f0e82f86b72",
+      "checked_at": "2026-12-06"
     },
     {
       "pdf_url": "https://www.mhlw.go.jp/content/001737209.pdf",
