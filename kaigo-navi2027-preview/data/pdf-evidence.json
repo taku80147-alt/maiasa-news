@@ -4,6 +4,95 @@
   "disclaimer": "PDFの対応案見出しを機械抽出。資料全文の理解・法的な適用判断は人による確認が必要です。",
   "articles": [
     {
+      "id": "n-pay-279",
+      "meeting_date": "2026-12-10",
+      "source_url": "https://www.mhlw.go.jp/stf/newpage_77822.html",
+      "status": "公式資料の「対応案」見出しを機械抽出（未審査）",
+      "scope": "資料にある検討項目を探しやすくしたものです。新制度の決定・適用条件・数値を保証する解説ではありません。",
+      "documents": [
+        {
+          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001778527.pdf",
+          "pdf_sha256": "be496e05d0e1c0a4696055978ce771c885af5322466860a7b7288be5cc98333e",
+          "label": "【資料１】指定居宅サービス等の事業の人員、設備及び運営に関する基準等の改正等に関する事項について（案）［792KB］",
+          "extractor_version": 3,
+          "pdf_pages": 18,
+          "checked_at": "2026-12-10",
+          "topics": []
+        },
+        {
+          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001778529.pdf",
+          "pdf_sha256": "2f943a2b61a3185a994bdc8a2350ecb054055e32efd3abf2eb6cd14b150d06f6",
+          "label": "【参考資料１】指定居宅サービス等の事業の人員、設備及び運営に関する基準等の改正等に関する事項について（案）［1.9MB］",
+          "extractor_version": 3,
+          "pdf_pages": 76,
+          "checked_at": "2026-12-10",
+          "topics": [
+            {
+              "heading": "このページの対応案（本文の確認が必要）",
+              "pdf_page": 3,
+              "evidence": "◼指定サービス等と、これに対応する特定地域事業を同一の事業所において一体的に運営する場合には、現行の介護予防サービス等との一体的な運営に係る取扱いと同様に、人員及び設備・備品等について、一体として取り扱うことができるよう、必要な規定を設けることとしてはどうか。"
+            },
+            {
+              "heading": "訪問介護",
+              "pdf_page": 5,
+              "evidence": "◼中山間・人口減少地域等において、地域の実情に応じた持続的なサービス提供体制を確保する観点から、事業所ごとの一律の配置に限らず、ICTの活用や事業所間・サービス間の連携等により、利用者の安全及びサービスの質に必要な管理・専門的機能を確保することを前提として、例えば、以下のような弾力化を検討してはどうか。"
+            },
+            {
+              "heading": "訪問入浴介護",
+              "pdf_page": 5,
+              "evidence": "◼訪問入浴介護について、利用者の状態に応じ、ICTを活用した看護職員への相談体制や、医療機関・訪問看護事業所等との連携体制を確保することを前提として、看護職員の配置やサービス提供体制を柔軟化することを検討してはどうか。"
+            },
+            {
+              "heading": "特定地域運営推進会議",
+              "pdf_page": 7,
+              "evidence": "◼特定地域運営推進会議について、事業者及び関係者の事務負担を軽減しつつ、サービスの質・安全性の確保や職員負担への配慮に係る実効性を担保し、これらの状況を適切に評価・確認する観点から、以下の内容及び手法で事業者・施設が主体となり、市町村等の支援を受けつつ開催し、その結果に基づき必要な対応をとることとしてはどうか。"
+            },
+            {
+              "heading": "参画主体",
+              "pdf_page": 7,
+              "evidence": ""
+            }
+          ]
+        },
+        {
+          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001778528.pdf",
+          "pdf_sha256": "0cc32a4d7e65a2d447588d6f20b7f027ca4e516fe6c973062d094e3fa30f1f5d",
+          "label": "【資料２】介護人材の確保に向けた処遇改善等［2.6MB］",
+          "extractor_version": 3,
+          "pdf_pages": 33,
+          "checked_at": "2026-12-10",
+          "topics": [
+            {
+              "heading": "このページの対応案（本文の確認が必要）",
+              "pdf_page": 2,
+              "evidence": ""
+            },
+            {
+              "heading": "このページの対応案（本文の確認が必要）",
+              "pdf_page": 3,
+              "evidence": ""
+            },
+            {
+              "heading": "このページの対応案（本文の確認が必要）",
+              "pdf_page": 6,
+              "evidence": ""
+            },
+            {
+              "heading": "加算の簡素化について",
+              "pdf_page": 9,
+              "evidence": "◼職場環境等要件及びキャリアパス要件Ⅱ・Ⅴを処遇改善加算の要件から切り離す方向で検討する場合には、各区分に残る要件と評価内容を整理した上で、加算区分の集約を図ってはどうか。"
+            },
+            {
+              "heading": "生産性向上等に取り組む事業者に対する上乗せについて",
+              "pdf_page": 10,
+              "evidence": "◼生産性向上や協働化を通じた職員の負担軽減及び持続的な賃上げを促進する観点から、これらの取組を行う事業者に対する上乗せの評価を継続してはどうか。"
+            }
+          ]
+        }
+      ],
+      "warnings": []
+    },
+    {
       "id": "n-ins-140",
       "meeting_date": "2026-12-07",
       "source_url": "https://www.mhlw.go.jp/stf/newpage_77820.html",
@@ -652,43 +741,6 @@
           "extractor_version": 3,
           "pdf_pages": 197,
           "checked_at": "2026-11-17",
-          "topics": []
-        }
-      ],
-      "warnings": []
-    },
-    {
-      "id": "n-ins-138",
-      "meeting_date": "2026-11-09",
-      "source_url": "https://www.mhlw.go.jp/stf/newpage_77213.html",
-      "status": "公式資料の「対応案」見出しを機械抽出（未審査）",
-      "scope": "資料にある検討項目を探しやすくしたものです。新制度の決定・適用条件・数値を保証する解説ではありません。",
-      "documents": [
-        {
-          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001766402.pdf",
-          "pdf_sha256": "dc3f763d995cb612291b984fbc845dd2c9d6a2488c19e067623eb34b416555af",
-          "label": "資料１ 特定地域の基準案について（報告）［PDF形式：2.4MB］",
-          "extractor_version": 3,
-          "pdf_pages": 37,
-          "checked_at": "2026-11-17",
-          "topics": []
-        },
-        {
-          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001766403.pdf",
-          "pdf_sha256": "8af621afbd8c7850dd82c48745bcbad5f6987e935237a6c7ced90d4efe5b466b",
-          "label": "資料２ 特定地域居宅サービス等事業について［PDF形式：4.4MB］",
-          "extractor_version": 3,
-          "pdf_pages": 62,
-          "checked_at": "2026-11-18",
-          "topics": []
-        },
-        {
-          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001766404.pdf",
-          "pdf_sha256": "5e962301572bd62e17fdfa0ef96b8217f540d6faa7e74fc17c5955ebde15efa3",
-          "label": "資料３ 有料老人ホームに係る登録制の施行に向けた対応について（報告）［PDF形式：1.4MB］",
-          "extractor_version": 3,
-          "pdf_pages": 11,
-          "checked_at": "2026-11-18",
           "topics": []
         }
       ],
