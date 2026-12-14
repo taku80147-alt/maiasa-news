@@ -4,6 +4,43 @@
   "disclaimer": "PDFの対応案見出しを機械抽出。資料全文の理解・法的な適用判断は人による確認が必要です。",
   "articles": [
     {
+      "id": "n-ins-141",
+      "meeting_date": "2026-12-14",
+      "source_url": "https://www.mhlw.go.jp/stf/newpage_78023.html",
+      "status": "公式資料の「対応案」見出しを機械抽出（未審査）",
+      "scope": "資料にある検討項目を探しやすくしたものです。新制度の決定・適用条件・数値を保証する解説ではありません。",
+      "documents": [
+        {
+          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001779501.pdf",
+          "pdf_sha256": "ffa70ff3ed8848203fa2ee50c6685aafe2c92b2dea5da0d81257da2b9bfc0f46",
+          "label": "資料１－１ これまでの議論の整理（持続可能性の確保）［PDF形式：841KB］",
+          "extractor_version": 3,
+          "pdf_pages": 15,
+          "checked_at": "2026-12-14",
+          "topics": []
+        },
+        {
+          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001779502.pdf",
+          "pdf_sha256": "fd6da5fc86a681680576feb2af116870c8e6f0cc7e5ce20f4c3300a3c1353fa3",
+          "label": "資料１－２ 持続可能性の確保（給付と負担）について［PDF形式：1.7MB］",
+          "extractor_version": 3,
+          "pdf_pages": 28,
+          "checked_at": "2026-12-14",
+          "topics": []
+        },
+        {
+          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001779503.pdf",
+          "pdf_sha256": "e4fc63eaf5c6a67c8316444c5b713130e6f3e393b7c92c68d830235fd10e2fd2",
+          "label": "資料２ 要介護認定の調査の委託について［PDF形式：715KB］",
+          "extractor_version": 3,
+          "pdf_pages": 8,
+          "checked_at": "2026-12-14",
+          "topics": []
+        }
+      ],
+      "warnings": []
+    },
+    {
       "id": "n-pay-279",
       "meeting_date": "2026-12-10",
       "source_url": "https://www.mhlw.go.jp/stf/newpage_77822.html",
@@ -687,61 +724,6 @@
               "evidence": "◼訪問系・通所系・居宅支援事業所においても、機器の導入による効果発現までの一定の期間、テクノロジーの活用を継続的に支援するため、委員会の開催や必要な安全対策を講じた上で、「業務の効率化、質の向上、職員の負担の軽減に資する機器（※）」を導入し、生産性向上ガイドラインに基づいた業務改善を継続的に行っている事業所を新たに評価してはどうか。"
             }
           ]
-        }
-      ],
-      "warnings": []
-    },
-    {
-      "id": "n-econ-45",
-      "meeting_date": "2026-11-16",
-      "source_url": "https://www.mhlw.go.jp/stf/newpage_77357.html",
-      "status": "公式資料の「対応案」見出しを機械抽出（未審査）",
-      "scope": "資料にある検討項目を探しやすくしたものです。新制度の決定・適用条件・数値を保証する解説ではありません。",
-      "documents": [
-        {
-          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001771118.pdf",
-          "pdf_sha256": "582f6d115b2a45f2b75adeb1d7e98e64f603e59f124559ebfec656de94424e79",
-          "label": "【資料１】令和８年度介護事業経営実態調査結果の概要（案）［1.1MB］",
-          "extractor_version": 3,
-          "pdf_pages": 22,
-          "checked_at": "2026-11-22",
-          "topics": []
-        },
-        {
-          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001769457.pdf",
-          "pdf_sha256": "22cce7b28a112a013d057b10e8ad8d28e671ec608f5eb42cfb584ef2f049154c",
-          "label": "【資料２】令和８年度介護事業経営実態調査結果（案）［2.1MB］",
-          "extractor_version": 3,
-          "pdf_pages": 108,
-          "checked_at": "2026-11-16",
-          "topics": []
-        },
-        {
-          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001771553.pdf",
-          "pdf_sha256": "d1b8d9e7b50bade8652d4fc08159cdc3b7fc7f1ee611b83c068eaf50c9b6723f",
-          "label": "【資料３】令和８年度介護従事者処遇状況等調査結果のポイント（案）［523KB］",
-          "extractor_version": 3,
-          "pdf_pages": 5,
-          "checked_at": "2026-11-22",
-          "topics": []
-        },
-        {
-          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001769459.pdf",
-          "pdf_sha256": "2b9e241c4c863cbc0f98c9686feb4642705114224bcf69c132615afd50cb621c",
-          "label": "【資料４】令和８年度介護従事者処遇状況等調査結果の概要（案）［656KB］",
-          "extractor_version": 3,
-          "pdf_pages": 25,
-          "checked_at": "2026-11-17",
-          "topics": []
-        },
-        {
-          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001769460.pdf",
-          "pdf_sha256": "5876d7b4127fe4e9649e61186f686cde605117093770f9c5dcd40712af43540d",
-          "label": "【資料５】令和８年度介護従事者処遇状況等調査結果（案）［3.4MB］",
-          "extractor_version": 3,
-          "pdf_pages": 197,
-          "checked_at": "2026-11-17",
-          "topics": []
         }
       ],
       "warnings": []
