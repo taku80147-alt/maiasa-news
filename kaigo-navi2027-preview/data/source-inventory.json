@@ -6,6 +6,19 @@
   ],
   "documents": [
     {
+      "id": "n-notice-vol-1560",
+      "date": "2026-12-15",
+      "title": "介護保険最新情報vol.1560(「指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令案等に係るパブリックコメントの開始についての送付について」)",
+      "source_url": "https://www.mhlw.go.jp/content/001780334.pdf",
+      "source_urls": [
+        "https://www.mhlw.go.jp/content/001780334.pdf"
+      ],
+      "index_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html",
+      "selection": "include",
+      "reason": "改正・制度運用・Q&Aに関する一次資料。本文の解釈は別途確認。",
+      "publication": "listed"
+    },
+    {
       "id": "n-notice-vol-1559",
       "date": "2026-12-14",
       "title": "介護保険最新情報vol.1559(「通信機能を備えた福祉用具の取扱いに関するQ&Aについて」及び「通信機能を備えた福祉用具の効果の実態把握に係る報告書の活用について」",
