@@ -3,6 +3,20 @@
   "disclaimer": "本文取得は解説の正確さを意味しません。原文の読込・確認待ちリストです。",
   "documents": [
     {
+      "pdf_url": "https://www.mhlw.go.jp/content/001780334.pdf",
+      "label": "介護保険最新情報vol.1560(「指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令案等に係るパブリックコメントの開始についての送付について」)",
+      "meeting_date": "2026-12-15",
+      "meeting_url": "https://www.mhlw.go.jp/content/001780334.pdf",
+      "status": "本文取得・解説未審査",
+      "pages": 26,
+      "chars": 26081,
+      "readable_page_rate": 1.0,
+      "tables_extracted": 0,
+      "notes_and_exceptions_candidates": 44,
+      "sha256": "3874d699dcbe71d79bce138367a026dd1ce8752541449df65539e34b7595d271",
+      "checked_at": "2026-12-15"
+    },
+    {
       "pdf_url": "https://www.mhlw.go.jp/content/12300000/001779503.pdf",
       "label": "資料２ 要介護認定の調査の委託について［PDF形式：715KB］",
       "meeting_date": "2026-12-14",
