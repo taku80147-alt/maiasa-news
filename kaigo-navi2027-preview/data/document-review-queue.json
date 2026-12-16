@@ -3,6 +3,48 @@
   "disclaimer": "本文取得は解説の正確さを意味しません。原文の読込・確認待ちリストです。",
   "documents": [
     {
+      "pdf_url": "https://www.mhlw.go.jp/content/12300000/001781214.pdf",
+      "label": "【資料１】令和９年度介護報酬改定に関する審議報告（案）［1.5MB］",
+      "meeting_date": "2026-12-16",
+      "meeting_url": "https://www.mhlw.go.jp/stf/newpage_77908.html",
+      "status": "本文取得・解説未審査",
+      "pages": 82,
+      "chars": 90824,
+      "readable_page_rate": 1.0,
+      "tables_extracted": 1,
+      "notes_and_exceptions_candidates": 165,
+      "sha256": "9b9bc6c69c66376f8b0f16f57d142055193e46d602fae83d679af0a28e2ede44",
+      "checked_at": "2026-12-16"
+    },
+    {
+      "pdf_url": "https://www.mhlw.go.jp/content/12300000/001781213.pdf",
+      "label": "【資料２】令和９年度介護報酬改定に関する審議報告（案）の概要［1.3MB］",
+      "meeting_date": "2026-12-16",
+      "meeting_url": "https://www.mhlw.go.jp/stf/newpage_77908.html",
+      "status": "本文取得・解説未審査",
+      "pages": 7,
+      "chars": 10268,
+      "readable_page_rate": 1.0,
+      "tables_extracted": 1,
+      "notes_and_exceptions_candidates": 22,
+      "sha256": "47835c0107fa233afb3b89a5e21d399897093012986f411b6cbba822bda32e45",
+      "checked_at": "2026-12-16"
+    },
+    {
+      "pdf_url": "https://www.mhlw.go.jp/content/12300000/001781173.pdf",
+      "label": "【志田委員提出資料】［328KB］",
+      "meeting_date": "2026-12-16",
+      "meeting_url": "https://www.mhlw.go.jp/stf/newpage_77908.html",
+      "status": "本文取得・解説未審査",
+      "pages": 2,
+      "chars": 2172,
+      "readable_page_rate": 1.0,
+      "tables_extracted": 1,
+      "notes_and_exceptions_candidates": 3,
+      "sha256": "aaff2d0b666438109be6dcf4b0edf64286d09aa0943ca75a2592b84f2d155cde",
+      "checked_at": "2026-12-16"
+    },
+    {
       "pdf_url": "https://www.mhlw.go.jp/content/001780334.pdf",
       "label": "介護保険最新情報vol.1560(「指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令案等に係るパブリックコメントの開始についての送付について」)",
       "meeting_date": "2026-12-15",
