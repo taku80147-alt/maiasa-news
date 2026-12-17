@@ -115,6 +115,20 @@
       "checked_at": "2026-12-14"
     },
     {
+      "pdf_url": "https://www.mhlw.go.jp/content/12300000/001781850.pdf",
+      "label": "【資料２】介護人材の確保に向けた処遇改善等［2.6MB］",
+      "meeting_date": "2026-12-10",
+      "meeting_url": "https://www.mhlw.go.jp/stf/newpage_77822.html",
+      "status": "本文取得・解説未審査",
+      "pages": 33,
+      "chars": 48503,
+      "readable_page_rate": 1.0,
+      "tables_extracted": 36,
+      "notes_and_exceptions_candidates": 96,
+      "sha256": "cdf4366bee1921a69a53b8c2b1708307fd231c21838a0f0b67e41fa7d61c0141",
+      "checked_at": "2026-12-17"
+    },
+    {
       "pdf_url": "https://www.mhlw.go.jp/content/12300000/001778529.pdf",
       "label": "【参考資料１】指定居宅サービス等の事業の人員、設備及び運営に関する基準等の改正等に関する事項について（案）［1.9MB］",
       "meeting_date": "2026-12-10",
@@ -133,7 +147,7 @@
       "label": "【資料２】介護人材の確保に向けた処遇改善等［2.6MB］",
       "meeting_date": "2026-12-10",
       "meeting_url": "https://www.mhlw.go.jp/stf/newpage_77822.html",
-      "status": "本文取得・解説未審査",
+      "status": "公式掲載URL変更・要再確認",
       "pages": 33,
       "chars": 48504,
       "readable_page_rate": 1.0,
