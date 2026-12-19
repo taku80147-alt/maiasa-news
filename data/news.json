@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
   "mode": "newspaper",
-  "updated_at": "2026-12-19T09:29:36.615620+09:00",
-  "updated_label": "12/19 09:29",
+  "updated_at": "2026-12-20T08:52:12.611247+09:00",
+  "updated_label": "12/20 08:52",
   "latest_article_date": "2026-12-18",
-  "new_count": 5,
+  "new_count": 0,
   "important_ids": [
     "2da9892c4b20fac4",
     "f39338102d131ba7",
