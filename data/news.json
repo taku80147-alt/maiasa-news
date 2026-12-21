@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "mode": "newspaper",
-  "updated_at": "2026-12-20T08:52:12.611247+09:00",
-  "updated_label": "12/20 08:52",
+  "updated_at": "2026-12-21T09:23:37.005488+09:00",
+  "updated_label": "12/21 09:23",
   "latest_article_date": "2026-12-18",
   "new_count": 0,
   "important_ids": [
@@ -286,29 +286,6 @@
       "distribution_note": "出典のページで本文を読めます。",
       "fact_note": "掲載・更新日は情報源の配信日時です。開催日とは異なります。",
       "body_sha256": "99deebaeac70bf9eceba2ffa224fbd0e55ddf5a781bf9705a0e124c0a754838d"
-    },
-    {
-      "title": "第57回明治神宮野球大会（大学の部）優勝報告について（仙台大学硬式野球部）",
-      "url": "https://www.pref.miyagi.jp/soshiki/sports/pressrelease/20261217.html",
-      "published": "2026-12-17",
-      "category": "sports",
-      "id": "fbd5d3323796c1a8",
-      "source": "宮城県",
-      "source_id": "miyagi",
-      "source_type": "official",
-      "primary": true,
-      "verified_source": true,
-      "date_label": "掲載・更新",
-      "summary": "本文は出典のページで読めます。掲載・更新日と開催日を分けてご確認ください。",
-      "detail": "",
-      "key_points": [],
-      "link_only": true,
-      "status": "見出し",
-      "distribution_allowed": false,
-      "distribution_policy_url": "",
-      "distribution_note": "出典のページで本文を読めます。",
-      "fact_note": "掲載・更新日は情報源の配信日時です。開催日とは異なります。",
-      "body_sha256": "152c043e2de2a47537f3b812ffb8451a5a68aad12261ca71597c4bfd21e34487"
     },
     {
       "title": "令和8年度第3回地域づくりパートナープロジェクト推進助成事業検討会（令和9年度申請事業公開プレゼンテーション審査）を開催します",
