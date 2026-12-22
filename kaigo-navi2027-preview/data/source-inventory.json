@@ -6,6 +6,19 @@
   ],
   "documents": [
     {
+      "id": "n-notice-vol-1561",
+      "date": "2026-12-21",
+      "title": "介護保険最新情報vol.1561(「全国ブロック別令和8年度介護サービス相談員派遣等事業説明会開催のご案内」)",
+      "source_url": "https://www.mhlw.go.jp/content/001783081.pdf",
+      "source_urls": [
+        "https://www.mhlw.go.jp/content/001783081.pdf"
+      ],
+      "index_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html",
+      "selection": "review_pending",
+      "reason": "見出しだけでは改正との関係を判断できないため、本文確認待ち。",
+      "publication": "not_listed"
+    },
+    {
       "id": "n-notice-vol-1560",
       "date": "2026-12-15",
       "title": "介護保険最新情報vol.1560(「指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令案等に係るパブリックコメントの開始についての送付について」)",
