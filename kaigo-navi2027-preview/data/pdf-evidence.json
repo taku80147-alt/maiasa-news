@@ -20,12 +20,12 @@
           "topics": []
         },
         {
-          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001782900.pdf",
-          "pdf_sha256": "954a8d2161f7f27ef20650822a496a7ca4d63b6ff5f9f328a9dc5aacf55070ac",
+          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001784457.pdf",
+          "pdf_sha256": "f264c5238ded2b832cd8ed76a8065995e913bbc65e80fbde6cd624066b9c8eeb",
           "label": "【資料２】令和９年度介護報酬改定に関する審議報告（案）の概要［1.3MB］",
           "extractor_version": 3,
           "pdf_pages": 7,
-          "checked_at": "2026-12-21",
+          "checked_at": "2026-12-23",
           "topics": []
         }
       ],
@@ -85,12 +85,12 @@
           "topics": []
         },
         {
-          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001781213.pdf",
-          "pdf_sha256": "47835c0107fa233afb3b89a5e21d399897093012986f411b6cbba822bda32e45",
+          "pdf_url": "https://www.mhlw.go.jp/content/12300000/001784456.pdf",
+          "pdf_sha256": "e769600221f94f7cc4d8a54c5d0f2dcae4aa0a995887511bf8fc1118b3cf79ec",
           "label": "【資料２】令和９年度介護報酬改定に関する審議報告（案）の概要［1.3MB］",
           "extractor_version": 3,
           "pdf_pages": 7,
-          "checked_at": "2026-12-16",
+          "checked_at": "2026-12-23",
           "topics": []
         }
       ],
