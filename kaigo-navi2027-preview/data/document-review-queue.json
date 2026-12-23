@@ -3,11 +3,25 @@
   "disclaimer": "本文取得は解説の正確さを意味しません。原文の読込・確認待ちリストです。",
   "documents": [
     {
-      "pdf_url": "https://www.mhlw.go.jp/content/12300000/001782900.pdf",
+      "pdf_url": "https://www.mhlw.go.jp/content/12300000/001784457.pdf",
       "label": "【資料２】令和９年度介護報酬改定に関する審議報告（案）の概要［1.3MB］",
       "meeting_date": "2026-12-21",
       "meeting_url": "https://www.mhlw.go.jp/stf/newpage_77994.html",
       "status": "本文取得・解説未審査",
+      "pages": 7,
+      "chars": 10562,
+      "readable_page_rate": 1.0,
+      "tables_extracted": 1,
+      "notes_and_exceptions_candidates": 22,
+      "sha256": "f264c5238ded2b832cd8ed76a8065995e913bbc65e80fbde6cd624066b9c8eeb",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "pdf_url": "https://www.mhlw.go.jp/content/12300000/001782900.pdf",
+      "label": "【資料２】令和９年度介護報酬改定に関する審議報告（案）の概要［1.3MB］",
+      "meeting_date": "2026-12-21",
+      "meeting_url": "https://www.mhlw.go.jp/stf/newpage_77994.html",
+      "status": "公式掲載URL変更・要再確認",
       "pages": 7,
       "chars": 10563,
       "readable_page_rate": 1.0,
@@ -73,6 +87,20 @@
       "checked_at": "2026-12-21"
     },
     {
+      "pdf_url": "https://www.mhlw.go.jp/content/12300000/001784456.pdf",
+      "label": "【資料２】令和９年度介護報酬改定に関する審議報告（案）の概要［1.3MB］",
+      "meeting_date": "2026-12-16",
+      "meeting_url": "https://www.mhlw.go.jp/stf/newpage_77908.html",
+      "status": "本文取得・解説未審査",
+      "pages": 7,
+      "chars": 10267,
+      "readable_page_rate": 1.0,
+      "tables_extracted": 1,
+      "notes_and_exceptions_candidates": 22,
+      "sha256": "e769600221f94f7cc4d8a54c5d0f2dcae4aa0a995887511bf8fc1118b3cf79ec",
+      "checked_at": "2026-12-23"
+    },
+    {
       "pdf_url": "https://www.mhlw.go.jp/content/12300000/001781214.pdf",
       "label": "【資料１】令和９年度介護報酬改定に関する審議報告（案）［1.5MB］",
       "meeting_date": "2026-12-16",
@@ -91,7 +119,7 @@
       "label": "【資料２】令和９年度介護報酬改定に関する審議報告（案）の概要［1.3MB］",
       "meeting_date": "2026-12-16",
       "meeting_url": "https://www.mhlw.go.jp/stf/newpage_77908.html",
-      "status": "本文取得・解説未審査",
+      "status": "公式掲載URL変更・要再確認",
       "pages": 7,
       "chars": 10268,
       "readable_page_rate": 1.0,
