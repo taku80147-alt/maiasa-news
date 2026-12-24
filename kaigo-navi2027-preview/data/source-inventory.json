@@ -6,6 +6,32 @@
   ],
   "documents": [
     {
+      "id": "n-notice-vol-1563",
+      "date": "2026-12-23",
+      "title": "介護保険最新情報vol.1563(「介護職員等処遇改善加算等 厚生労働省相談窓口」の電話番号の変更について)",
+      "source_url": "https://www.mhlw.go.jp/content/001785382.pdf",
+      "source_urls": [
+        "https://www.mhlw.go.jp/content/001785382.pdf"
+      ],
+      "index_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html",
+      "selection": "review_pending",
+      "reason": "見出しだけでは改正との関係を判断できないため、本文確認待ち。",
+      "publication": "not_listed"
+    },
+    {
+      "id": "n-notice-vol-1562",
+      "date": "2026-12-23",
+      "title": "介護保険最新情報vol.1562(介護保険の国庫負担金の算定等に関する政令の一部を改正する政令の公布について(通知))",
+      "source_url": "https://www.mhlw.go.jp/content/001785266.pdf",
+      "source_urls": [
+        "https://www.mhlw.go.jp/content/001785266.pdf"
+      ],
+      "index_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html",
+      "selection": "include",
+      "reason": "改正・制度運用・Q&Aに関する一次資料。本文の解釈は別途確認。",
+      "publication": "listed"
+    },
+    {
       "id": "n-notice-vol-1561",
       "date": "2026-12-21",
       "title": "介護保険最新情報vol.1561(「全国ブロック別令和8年度介護サービス相談員派遣等事業説明会開催のご案内」)",
@@ -448,15 +474,14 @@
       "id": "n-notice-vol-1528",
       "date": "2026-07-23",
       "title": "介護保険最新情報vol.1528(保険薬局及び保険薬剤師療養担当規則第2条の3の2第2項に規定する経済上の利益の提供による誘引の禁止について)",
-      "source_url": "https://www.mhlw.go.jp/content/001727399.pdf",
+      "source_url": "https://www.mhlw.go.jp/content/001785260.pdf",
       "source_urls": [
-        "https://www.mhlw.go.jp/content/001727399.pdf"
+        "https://www.mhlw.go.jp/content/001785260.pdf"
       ],
       "index_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html",
-      "editorial_reviewed_on": "2026-10-28",
-      "selection": "include",
-      "reason": "2026-10-28に一次PDFの発出趣旨・本文を確認。PDF2～4ページ：高齢者施設と薬局間の利益提供禁止について解釈を整理。",
-      "publication": "listed"
+      "selection": "review_pending",
+      "reason": "見出しだけでは改正との関係を判断できないため、本文確認待ち。",
+      "publication": "not_listed"
     },
     {
       "id": "n-notice-vol-1527",
