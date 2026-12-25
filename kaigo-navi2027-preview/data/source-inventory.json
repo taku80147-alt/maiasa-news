@@ -6,6 +6,19 @@
   ],
   "documents": [
     {
+      "id": "n-notice-vol-1564",
+      "date": "2026-12-24",
+      "title": "介護保険最新情報vol.1564(第10期計画期間に向けた第1号保険料に関する検討について(見直し内容及び諸係数))",
+      "source_url": "https://www.mhlw.go.jp/content/001786101.pdf",
+      "source_urls": [
+        "https://www.mhlw.go.jp/content/001786101.pdf"
+      ],
+      "index_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html",
+      "selection": "include",
+      "reason": "介護保険事業計画・第1号保険料に関する検討資料。制度決定とは扱わず、本文の解釈は別途確認。",
+      "publication": "listed"
+    },
+    {
       "id": "n-notice-vol-1563",
       "date": "2026-12-23",
       "title": "介護保険最新情報vol.1563(「介護職員等処遇改善加算等 厚生労働省相談窓口」の電話番号の変更について)",
