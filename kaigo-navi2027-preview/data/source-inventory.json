@@ -6,6 +6,19 @@
   ],
   "documents": [
     {
+      "id": "n-notice-vol-1565",
+      "date": "2026-12-25",
+      "title": "介護保険最新情報Vol.1565(地域支援事業の令和9年度当初予算案について)",
+      "source_url": "https://www.mhlw.go.jp/content/001786576.pdf",
+      "source_urls": [
+        "https://www.mhlw.go.jp/content/001786576.pdf"
+      ],
+      "index_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html",
+      "selection": "review_pending",
+      "reason": "見出しだけでは改正との関係を判断できないため、本文確認待ち。",
+      "publication": "not_listed"
+    },
+    {
       "id": "n-notice-vol-1564",
       "date": "2026-12-24",
       "title": "介護保険最新情報vol.1564(第10期計画期間に向けた第1号保険料に関する検討について(見直し内容及び諸係数))",
