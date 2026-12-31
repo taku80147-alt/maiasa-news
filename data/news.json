@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
   "mode": "newspaper",
-  "updated_at": "2026-12-30T10:52:13.330004+09:00",
-  "updated_label": "12/30 10:52",
+  "updated_at": "2026-12-31T10:43:13.224845+09:00",
+  "updated_label": "12/31 10:43",
   "latest_article_date": "2026-12-29",
-  "new_count": 1,
+  "new_count": 0,
   "important_ids": [
     "60ef9d729f077dae",
     "4a96db788bb0d3ca",
@@ -401,29 +401,6 @@
       "distribution_note": "出典のページで本文を読めます。",
       "fact_note": "掲載・更新日は情報源の配信日時です。開催日とは異なります。",
       "body_sha256": "30c73360b1bf6dd52d02a63b4e9f2e6d3e7a70ded1eca5be2138768b4c20ca3a"
-    },
-    {
-      "title": "宮城県民会館（東京エレクトロンホール宮城）の閉館について",
-      "url": "https://www.pref.miyagi.jp/soshiki/syoubun/kenminkaikan-closure.html",
-      "published": "2026-12-23",
-      "category": "local",
-      "id": "df9969a4731bbb40",
-      "source": "宮城県",
-      "source_id": "miyagi",
-      "source_type": "official",
-      "primary": true,
-      "verified_source": true,
-      "date_label": "掲載・更新",
-      "summary": "本文は出典のページで読めます。掲載・更新日と開催日を分けてご確認ください。",
-      "detail": "",
-      "key_points": [],
-      "link_only": true,
-      "status": "見出し",
-      "distribution_allowed": false,
-      "distribution_policy_url": "",
-      "distribution_note": "出典のページで本文を読めます。",
-      "fact_note": "掲載・更新日は情報源の配信日時です。開催日とは異なります。",
-      "body_sha256": "257395f4afe2707ee04d616be82aad5c43351e9b6913921ae2ffd1c20c2bfca1"
     }
   ],
   "source_errors": [
